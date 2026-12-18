@@ -1,0 +1,16 @@
+{
+  "events": [
+    {
+      "name": "gw150914-like",
+      "m1": 36,
+      "m2": 29,
+      "distance_mpc": 410
+    },
+    {
+      "name": "light-binary",
+      "m1": 14.2,
+      "m2": 7.5,
+      "distance_mpc": 320
+    }
+  ]
+}
